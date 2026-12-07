@@ -1,5 +1,5 @@
 ## Marketing, Customer & Product Performance — Gadget Retail Business
-[Marketing Campaign Overview](dashboards/marketing-campaign-overview.png)
+[Marketing Campaign Overview](file:///C:/Users/PC/Desktop/Finished%20jobs/Dataset_web_view/Marketing%20Campaign%20Dashboard.html#p0)
 
 **Problem:** Business spent ₦12.5M across 6 campaigns but couldn't tell which campaign, product, or customer segment actually drove profit.
 
